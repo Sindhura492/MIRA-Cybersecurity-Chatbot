@@ -66,18 +66,7 @@ export function Layout() {
 					</div>
 				</header>
 
-				{/* Our Component for mira will render here */}
 
-				<div className="flex flex-col min-h-[90vh] justify-between">
-					<Outlet />
-					<p className="text-center text-gray-500 text-wrap text-xs">
-						Copyright &copy; Mira, a product of denkMinds, Planspiel
-						Project {new Date().getFullYear()}
-					</p>
-				</div>
-
-				{/* Add the help button here */}
-				<HelpMenu />
 			</SidebarInset>
 		</SidebarProvider>
 	);
